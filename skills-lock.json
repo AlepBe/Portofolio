@@ -1,0 +1,54 @@
+{
+  "skills": {
+    "21st": {
+      "commit": "03b84681a4c76d6cf1afa8f963cd5e26fa712799",
+      "computedHash": "c5889242eda76627f66725572d13ff78aa3c3fb607db13d568528748fe38927c",
+      "skillPath": "skills/21st/SKILL.md",
+      "source": "21st-dev/skill",
+      "sourceType": "github"
+    },
+    "21st-ai": {
+      "commit": "03b84681a4c76d6cf1afa8f963cd5e26fa712799",
+      "computedHash": "1f3314eff73c01941ac1e8f6703742f163a10abe1adfa26f4a9885e6211d0a7f",
+      "skillPath": "skills/21st-ai/SKILL.md",
+      "source": "21st-dev/skill",
+      "sourceType": "github"
+    },
+    "21st-design-sync": {
+      "commit": "03b84681a4c76d6cf1afa8f963cd5e26fa712799",
+      "computedHash": "d70e17791930c263b13e7cb52c03eab8c04d19b5d0553340b6a670ac770f75da",
+      "skillPath": "skills/21st-design-sync/SKILL.md",
+      "source": "21st-dev/skill",
+      "sourceType": "github"
+    },
+    "21st-registry": {
+      "commit": "03b84681a4c76d6cf1afa8f963cd5e26fa712799",
+      "computedHash": "dffdbb485d3dd2eac6c414dec5b4b8622bfec34615d64c7f7d405b54da5db7b5",
+      "skillPath": "skills/21st-registry/SKILL.md",
+      "source": "21st-dev/skill",
+      "sourceType": "github"
+    },
+    "frontend-design": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "computedHash": "83485963700bcf11d5bf78118facb301676b69d918fee2e45a95e7f1a2840f6c",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "vercel-react-best-practices": {
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "computedHash": "7991ed4fbecdac23f47c1a40c243e00a212a9e7f3604db93959b3ae11dffe299",
+      "skillPath": "skills/react-best-practices/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github"
+    },
+    "web-design-guidelines": {
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "computedHash": "5994e4cfd86144903d2ba750f862b9e36af15e3297aac983679e347b99f6cb71",
+      "skillPath": "skills/web-design-guidelines/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
