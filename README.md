@@ -1,5 +1,6 @@
 # Alif Salsabil Salam — Web Developer Portfolio
 
+[![Live Demo](https://img.shields.io/badge/Live_Portfolio-portofolio--alifsalsabilsalam.vercel.app-2463EB?style=flat&logo=vercel&logoColor=white)](https://portofolio-alifsalsabilsalam.vercel.app)
 [![Next.js](https://img.shields.io/badge/Next.js-16.5-080D18?style=flat&logo=next.js&logoColor=white)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19-080D18?style=flat&logo=react&logoColor=78B7FF)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-080D18?style=flat&logo=typescript&logoColor=3178C6)](https://www.typescriptlang.org/)
@@ -7,6 +8,8 @@
 [![Framer Motion](https://img.shields.io/badge/Framer_Motion-12-080D18?style=flat&logo=framer&logoColor=white)](https://www.framer.com/motion/)
 
 Personal Web Developer portfolio website for **Alif Salsabil Salam**, an Informatics Engineering student at **Sriwijaya University** (est. 2025).
+
+**Live Website:** [https://portofolio-alifsalsabilsalam.vercel.app](https://portofolio-alifsalsabilsalam.vercel.app)
 
 Designed with a **Creative Developer / Editorial Tech** dark navy blueprint aesthetic, the site presents authentic technical capabilities, academic foundation, professional & community experience, and in-depth case studies for two featured full-stack web projects—each preserving its own native brand identity.
 

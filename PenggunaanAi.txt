@@ -1,0 +1,178 @@
+DOKUMENTASI PENGGUNAAN AI AGENT
+Project   : Personal Web Developer Portfolio — Alif Salsabil Salam
+Workspace : c:\portofolio
+Tanggal   : Desember 2026
+
+========================================================================
+1. INFORMASI AI AGENT & AI TOOLS YANG DIGUNAKAN
+========================================================================
+1. Google Antigravity
+   Peran : AI Agent utama dalam proses implementasi kode, perancangan dan
+           penyempurnaan UI/UX, refactoring, debugging, optimasi performa,
+           dan verifikasi build untuk Website Portfolio pribadi Alif
+           Salsabil Salam.
+   Bukti : Karena tidak tersedia public share URL percakapan Google
+           Antigravity yang dapat dibagikan secara publik, bukti autentik
+           proses interaksi dan pengerjaan disertakan dalam bentuk
+           tangkapan layar asli di dalam folder:
+
+               ScreenshotPenggunaanAgents/
+
+2. ChatGPT
+   Peran : AI pendukung dalam proses perancangan konsep/prompt dan
+           referensi diskusi pengembangan project Portfolio.
+   Bukti : Public Share URL Percakapan
+           https://chatgpt.com/share/6b274b82-9d0c-83ec-9fa9-26f65d45d62d
+
+Seluruh konten, identitas pribadi, riwayat pendidikan, pengalaman, serta
+dokumentasi screenshot proyek (TELLINTERN dan SIGAP UMKM) bersumber dari
+data dan aset asli milik pemilik portfolio.
+
+========================================================================
+2. RINGKASAN TOOLS & TEKNOLOGI DALAM PROJECT
+========================================================================
+- Framework & Library : Next.js 16 (App Router, Turbopack), React 19,
+                        TypeScript 5
+- Styling & Animasi   : Tailwind CSS 4, Framer Motion, Lucide React
+- Tipografi           : Google Fonts via next/font/google (Bricolage
+                        Grotesque, IBM Plex Sans, IBM Plex Mono)
+- Quality & Tooling   : ESLint (eslint-config-next), npm, Git
+- Agent Skills (.agents/skills/):
+  * frontend-design (anthropics/skills)
+  * web-design-guidelines (vercel-labs/agent-skills)
+  * vercel-react-best-practices (vercel-labs/agent-skills)
+  * 21st, 21st-ai, 21st-design-sync, 21st-registry (21st-dev/skill)
+
+========================================================================
+3. PERAN GOOGLE ANTIGRAVITY DALAM PROSES PENGEMBANGAN
+========================================================================
+
+A. Pengembangan Frontend dan Komponen UI
+- Membantu inisialisasi struktur proyek Next.js + TypeScript + Tailwind CSS
+  serta pemisahan data terpusat pada `src/data/portfolio.ts` dan
+  `src/data/projects.ts` agar seluruh informasi mudah dikelola dan diedit.
+- Membantu pembangunan komponen UI modular di `src/components/`:
+  Navbar, Hero, AboutMe, Statistics, TechnicalSkills, DevelopmentFocus,
+  EducationJourney, ExperienceSection, FeaturedProjects,
+  DevelopmentApproach, ContactCTA, ContactSection, Footer,
+  TellInternCaseStudy, SigapCaseStudy, ProjectGallery, BlueprintMotion,
+  MotionPrimitives, dan SocialIcons.
+- Mengorganisasi 15 aset gambar asli (potret transparan `alif-cutout.png`,
+  dokumentasi TELLINTERN, dan dokumentasi SIGAP UMKM) ke dalam folder
+  `public/images/` dengan rasio aspek dan warna asli yang tetap terjaga.
+
+B. Perancangan dan Penyempurnaan Layout Website
+- Menerapkan arahan visual Creative Developer / Editorial Tech bertema dark
+  navy (`#080D18` hingga `#192B42`) dengan blueprint grid halus, hairline
+  divider, crosshair registration marks, serta tekstur grain tipis.
+- Melakukan iterasi desain untuk mengganti font awal ke sistem tipografi
+  Bricolage Grotesque (display), IBM Plex Sans (body/navigasi), dan
+  IBM Plex Mono (label teknis & metadata).
+- Menghilangkan pola desain generik/template (seperti penggunaan gradient
+  text berlebihan, dekorasi traffic-light palsu, kartu seragam bergaya SaaS,
+  serta eyebrow berulang) agar tampilan lebih autentik dan editorial.
+- Mempertahankan identitas warna asli masing-masing proyek unggulan:
+  TELLINTERN dengan identitas Merah (`#D60000`) & Dark Navy (`#071A2D`),
+  serta SIGAP UMKM dengan identitas Biru (`#416B9D` / `#6D9BCA`) & Deep
+  Navy (`#08172B`) ditambah aksen emas untuk badge penghargaan kompetisi.
+
+C. Implementasi Responsive Design
+- Menyusun tata letak adaptif untuk desktop (`1440px`), tablet (`1024px`),
+  dan mobile (`390px`) tanpa horizontal overflow.
+- Mengimplementasikan mobile hamburger navigation drawer yang responsif,
+  Hero bertumpuk pada layar kecil, grid statistik 2x2 di mobile dan 4 kolom
+  di desktop, timeline pendidikan dan pengalaman yang otomatis berubah dari
+  horizontal (desktop) menjadi vertikal (mobile), serta tampilan screenshot
+  desktop dan mobile yang proporsional di seluruh viewport.
+
+D. Penggunaan Skills dan Best Practices
+- Menginstal dan menerapkan panduan dari skill `frontend-design` untuk
+  menjaga hierarki tipografi, kesengajaan komposisi, dan menghilangkan
+  elemen dekoratif yang tidak relevan.
+- Menerapkan aturan `web-design-guidelines`: `color-scheme: dark`,
+  `viewport.themeColor`, skip-to-content link (`#main-content`),
+  `scroll-margin-top` agar anchor tidak tertutup sticky navbar, fokus
+  keyboard `:focus-visible`, `aria-live="polite"`, `overscroll-contain`
+  pada modal/drawer, penghapusan `transition-all`, serta kepatuhan penuh
+  terhadap `prefers-reduced-motion`.
+- Menerapkan panduan `vercel-react-best-practices` untuk menjaga performa
+  render, pemisahan komponen, penggunaan passive event listener, serta
+  menghindari state update yang memicu re-render berulang.
+
+E. Debugging, Refactoring, dan Optimasi Performa
+- Memperbaiki error build saat impor ikon yang sudah dihapus pada versi
+  terbaru `lucide-react` dengan menggantinya menggunakan ikon yang valid.
+- Mengoptimalkan `BlueprintMotion.tsx` (progress bar scroll, koordinat
+  pointer, dan animasi watermark) menggunakan direct DOM refs di dalam
+  `requestAnimationFrame` agar bebas dari error ESLint
+  `react-hooks/set-state-in-effect` sekaligus menghindari re-render React
+  berlebihan saat pengguna menggerakkan kursor atau melakukan scroll.
+- Menemukan dan memperbaiki bug animasi `MaskLineReveal` (kombinasi
+  `whileInView` dengan `y: "105%"` di dalam `overflow-hidden` yang sempat
+  membuat beberapa judul section tidak terpicu/hilang) dengan membangun
+  hook `useReliableInView` berbasis `IntersectionObserver` + fallback posisi
+  viewport pada wrapper statis.
+- Merapikan keseimbangan tinggi kartu dan jarak antar-section pada
+  `DevelopmentFocus`, `TechnicalSkills`, `FeaturedProjects`, `AboutMe`,
+  `ExperienceSection`, dan `DevelopmentApproach` agar tidak muncul ruang
+  kosong berlebih atau elemen tidak rata.
+
+F. Testing dan Verifikasi Hasil Akhir
+- Menjalankan pemeriksaan kode statis dengan `npm run lint` (ESLint) hingga
+  mencapai 0 error di seluruh komponen dan halaman.
+- Menjalankan `npm run build` (Next.js Turbopack + TypeScript check) untuk
+  memastikan seluruh halaman (`/`, `/projects/tellintern`, dan
+  `/projects/sigap-umkm`) terkompilasi dan ter-prerender secara statis
+  tanpa error.
+- Memverifikasi keberadaan seluruh 15 path gambar di `public/images/` agar
+  tidak ada broken image, serta memeriksa kepatuhan aturan kode (tanpa
+  `transition-all`, tanpa `outline-none` tanpa pengganti fokus, dan
+  pengecekan konsistensi tipografi).
+
+G. Pengembangan Fitur dan Penyempurnaan Portfolio
+- Menambahkan halaman case study lengkap untuk TELLINTERN
+  (`/projects/tellintern`) dan SIGAP UMKM (`/projects/sigap-umkm`) dengan
+  galeri interaktif (`ProjectGallery`), filter perangkat (All/Desktop/Mobile),
+  dan modal Lightbox dengan navigasi keyboard (`Escape`, `ArrowLeft`,
+  `ArrowRight`).
+- Menambahkan section baru "Professional & Development Experience"
+  (PT Telkom Indonesia, HMIF 2026, GDGoc UNSRI) dengan data terpusat yang
+  mudah diperbarui.
+- Menambahkan sistem animasi halus berbasis Framer Motion (`MotionProvider`,
+  `FadeInUp`, `MaskLineReveal`, `StaggerGroup`, `AnimatedLine`,
+  `AnimatedCounter`, `MagneticHover`, `layoutId` tab switcher, dan
+  `AnimatePresence` crossfade).
+- Menambahkan pencapaian kompetisi resmi SIGAP UMKM (2nd Place — National
+  Essay Competition, The 10th National Economics and Management Olympiad,
+  IPB University, 2026) pada kartu proyek unggulan dan section "Competition
+  Recognition" di halaman case study SIGAP UMKM.
+- Menyusun dokumentasi proyek `README.md` sesuai standar industri.
+
+========================================================================
+4. DAFTAR BUKTI SCREENSHOT (ScreenshotPenggunaanAgents/)
+========================================================================
+Bukti percakapan asli dengan Google Antigravity pada proyek Portfolio
+disimpan di folder `ScreenshotPenggunaanAgents/` dengan penamaan kronologis:
+
+Tersedia saat ini:
+- 01-initial-prompt.png
+  Prompt awal (FINAL MASTER PROMPT), inisialisasi Next.js/TypeScript/
+  Tailwind CSS, pengelolaan aset `public/images/`, dan build awal.
+- 04-ui-ux-improvement.png
+  Peningkatan arahan desain Creative Developer / Editorial Tech, pembaruan
+  tipografi (Bricolage Grotesque, IBM Plex Sans, IBM Plex Mono), blueprint
+  grid, dan penambahan section Experience.
+- 06-debugging-and-refactoring.png
+  Debugging dan refactoring bug animasi & layout ruang kosong pada
+  `MotionPrimitives.tsx`, penyeimbangan grid section, serta verifikasi
+  ESLint dan build.
+- 08-final-result.png
+  Pembaruan fitur akhir penghargaan kompetisi nasional SIGAP UMKM (2nd
+  Place National Essay Competition, IPB University 2026) dan verifikasi
+  final ESLint + production build.
+
+Slot tambahan (dapat dilengkapi secara manual bila screenshot tersedia):
+- 02-project-setup.png
+- 03-frontend-development.png
+- 05-responsive-design.png
+- 07-testing-and-verification.png
